@@ -8,6 +8,9 @@ artifacts:
   a2a/anew-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/anew-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   ai-catalog/anew-ai-catalog.json:
     method: unknown
     evidence: no authorship recorded
@@ -16,6 +19,9 @@ artifacts:
     evidence: no authorship recorded
   authentication/anew-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/anew-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   certification/observations-2026-11-11.jsonl:
     method: unknown
@@ -62,6 +68,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -71,7 +80,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,12 +155,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/anew-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/anew-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/anew-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/anew-mcp-tools-list.json:
     method: unknown
     evidence: no authorship recorded
@@ -184,6 +202,9 @@ artifacts:
     evidence: declared in the artifact
   plans/anew-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/anew-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   privacy/anew-privacy-policy.yml:
     method: harvested
